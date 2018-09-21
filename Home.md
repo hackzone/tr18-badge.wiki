@@ -16,7 +16,7 @@ Wait.. why is there an ESP8266 breakout on this thing?!
 * Because as any badass badge should, there's a Defcon Shitty AddOn (SAO) breakout on the badge, and if you want to use more than only its power bus, you can do just that with an ESP :')
 
 ## Bugs everywhere!
-D3 doesn't have a trace to its GND pin ¯\_(ツ)_/¯ You need to bend the GND pin of D4 to D3 to bridge the two.
+D3 doesn't have a trace to its GND pin ¯\\_(ツ)_/¯ You need to bend the GND pin of D4 to D3 to bridge the two.
 
 ## Team
 Team HackZone delegation:
