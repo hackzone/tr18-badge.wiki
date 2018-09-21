@@ -1,6 +1,11 @@
 ## Assembly Instructions
 
-[Photo assembly instructions: https://imgur.com/a/LZrb8vO](https://imgur.com/a/LZrb8vO)
+<img src="https://imgur.com/download/bx6B5GE" width="300" />
+<br />
+<br />
+
+### Photo assembly instructions: &nbsp;&nbsp;&nbsp; [https://imgur.com/a/LZrb8vO](https://imgur.com/a/LZrb8vO)
+<br />
 
 ## K so what do?
 
@@ -19,6 +24,6 @@ Wait.. why is there an ESP8266 breakout on this thing?!
 D3 doesn't have a trace to its GND pin ¯\\_(ツ)_/¯ You need to bend the GND pin of D4 to D3 to bridge the two.
 
 ## Team
-Team HackZone delegation:
-`Quinten van Kessel` - Prototyping, packaging
+HackZone delegation:<br>
+`Quinten van Kessel` - Prototyping, packaging<br />
 `Tom Clement` - PCB design, ordering, packaging
